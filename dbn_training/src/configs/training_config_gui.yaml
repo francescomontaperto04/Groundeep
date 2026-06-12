@@ -1,0 +1,20 @@
+algorithm: i
+dataset_path: C:/Users/monta/Desktop/dataset_e_modelli
+dataset_name: stimuli_dataset_10_10.npz
+dataset_distribution: uniform
+multimodal_flag: false
+layer_sizes_list:
+- - 10000
+  - 1500
+  - 1500
+learning_rate: 0.1
+weight_penalty: 0.0002
+init_momentum: 0.5
+final_momentum: 0.95
+cd_k: 1
+epochs: 100
+batch_size: 128
+sparsity: false
+sparsity_factor: 0.1
+save_path: ./networks/idbn
+save_name: siculo
